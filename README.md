@@ -76,6 +76,12 @@ npm run dev
 
 ---
 
+## 🌐 Live Demo
+
+🚀 **Try TideLine here:** [Launch TideLine](PASTE_YOUR_DEPLOYED_LINK_HERE)
+
+Explore the online video editing experience directly in your browser.
+
 ## 📁 Project Structure
 
 ```text
