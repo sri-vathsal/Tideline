@@ -78,7 +78,7 @@ npm run dev
 
 ## 🌐 Live Demo
 
-🚀 **Try TideLine here:** [Launch TideLine](PASTE_YOUR_DEPLOYED_LINK_HERE)
+🚀 **Try TideLine here:** [Launch TideLine](https://tideline-tau-nine.vercel.app/#/projects)
 
 Explore the online video editing experience directly in your browser.
 
