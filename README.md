@@ -1,73 +1,116 @@
-# React + TypeScript + Vite
+# 🎬 TideLine
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+### Your Videos. Your Creativity. One Editing Studio.
 
-Currently, two official plugins are available:
+TideLine is an online video editing platform designed to bring video creation and editing into the browser.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+The goal is to provide users with an accessible editing experience without requiring traditional desktop video editing software.
 
-## React Compiler
+---
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## 🚀 About the Project
 
-## Expanding the ESLint configuration
+Video editing often requires powerful desktop applications, complicated workflows, and considerable system resources.
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+TideLine aims to simplify this experience by bringing video editing capabilities to the web.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+Users can work on their video projects through an online interface.
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## ✨ Project Vision
+
+- 🌐 Browser-based video editing.
+- 🎞️ An accessible video creation experience.
+- 🎨 A modern and intuitive editing interface.
+- ⚡ Streamlined creative workflows.
+- 🚀 Continuous development and improvements.
+
+---
+
+## 🛠️ Technology Stack
+
+| Technology | Purpose |
+|---|---|
+| React | User interface |
+| TypeScript | Type safety |
+| Vite | Development and build tooling |
+| ESLint | Code quality |
+
+---
+
+## 💻 Getting Started
+
+### Prerequisites
+
+- Node.js 18 or later
+- npm
+
+### Installation
+
+1. Clone the repository:
+
+```bash
+git clone https://github.com/sri-vathsal/Tideline.git
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+2. Navigate into the project:
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
-
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+```bash
+cd Tideline
 ```
+
+3. Install dependencies:
+
+```bash
+npm install
+```
+
+4. Start the development server:
+
+```bash
+npm run dev
+```
+
+5. Open the local URL displayed in your terminal.
+
+---
+
+## 📁 Project Structure
+
+```text
+Tideline/
+├── public/
+├── src/
+├── index.html
+├── package.json
+├── tsconfig.json
+├── vite.config.ts
+└── README.md
+```
+
+---
+
+## 🎯 Project Goals
+
+- Build a modern online video editing platform.
+- Develop an accessible editing experience.
+- Explore browser-based media processing.
+- Continuously improve the platform.
+
+---
+
+## 👨‍💻 Developer
+
+**Sri Vathsal**
+
+GitHub: https://github.com/sri-vathsal
+
+---
+
+<div align="center">
+
+### 🎬 TideLine
+**Create. Edit. Experience.**
+
+</div>
